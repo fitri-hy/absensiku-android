@@ -1,0 +1,190 @@
+<resources>
+    <string name="app_name">AbsensiKu</string>
+
+    <!-- Navigation -->
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_students">Siswa</string>
+    <string name="nav_reports">Laporan</string>
+    <string name="nav_import">Impor/Ekspor</string>
+    <string name="nav_settings">Pengaturan</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">Stasiun Absensi</string>
+    <string name="scanner_tap_to_scan">Ketuk untuk Memulai Scan</string>
+    <string name="scanner_scanning">Memindai QR Code&#8230;</string>
+    <string name="scanner_camera_denied">Kamera ditolak. Aktifkan di Pengaturan.</string>
+    <string name="scanner_no_camera">Kamera tidak tersedia.</string>
+    <string name="scanner_info_title">Informasi Siswa</string>
+    <string name="scanner_standby">Standby</string>
+    <string name="scanner_active">Aktif Memindai</string>
+
+    <!-- Student -->
+    <string name="student_add">Tambah Siswa</string>
+    <string name="student_edit">Edit Siswa</string>
+    <string name="student_delete">Hapus Siswa</string>
+    <string name="student_delete_confirm">Yakin ingin menghapus siswa ini?</string>
+    <string name="student_nis">NIS/NISN</string>
+    <string name="student_name">Nama Lengkap</string>
+    <string name="student_gender">Jenis Kelamin</string>
+    <string name="student_male">Laki-laki</string>
+    <string name="student_female">Perempuan</string>
+    <string name="student_class">Kelas</string>
+    <string name="student_major">Jurusan</string>
+    <string name="student_birth_place">Tempat Lahir</string>
+    <string name="student_birth_date">Tanggal Lahir</string>
+    <string name="student_address">Alamat</string>
+    <string name="student_contact">Kontak</string>
+    <string name="student_parent">Nama Orang Tua</string>
+    <string name="student_status">Status</string>
+    <string name="student_active">Aktif</string>
+    <string name="student_inactive">Tidak Aktif</string>
+    <string name="student_graduated">Lulus</string>
+    <string name="student_transfer">Pindahan</string>
+    <string name="student_photo">Foto Siswa</string>
+    <string name="student_take_photo">Ambil Foto</string>
+    <string name="student_pick_photo">Pilih Foto</string>
+    <string name="student_no_photo">Tidak ada foto</string>
+    <string name="student_qr">QR Code</string>
+    <string name="student_qr_download">Download QR</string>
+    <string name="student_qr_regenerate">Regenerate QR</string>
+    <string name="student_qr_print">Print Kartu</string>
+    <string name="student_no_records">Belum ada siswa. Tambahkan siswa pertama.</string>
+    <string name="student_search_hint">Cari siswa&#8230;</string>
+    <string name="student_filter_class">Filter Kelas</string>
+    <string name="student_filter_all">Semua Kelas</string>
+
+    <!-- Attendance Status -->
+    <string name="status_present">Hadir</string>
+    <string name="status_late">Terlambat</string>
+    <string name="status_sick">Sakit</string>
+    <string name="status_authorized">Izin</string>
+    <string name="status_absent">Alpa</string>
+
+    <!-- Reports -->
+    <string name="reports_title">Laporan Absensi</string>
+    <string name="reports_daily">Harian</string>
+    <string name="reports_weekly">Mingguan</string>
+    <string name="reports_monthly">Bulanan</string>
+    <string name="reports_class">Per Kelas</string>
+    <string name="reports_student">Per Siswa</string>
+    <string name="reports_filter">Filter</string>
+    <string name="reports_date_range">Rentang Tanggal</string>
+    <string name="reports_from">Dari</string>
+    <string name="reports_to">Sampai</string>
+    <string name="reports_all_classes">Semua Kelas</string>
+    <string name="reports_export">Ekspor Laporan</string>
+    <string name="reports_no_data">Tidak ada data absensi untuk filter ini.</string>
+    <string name="reports_summary">Ringkasan</string>
+    <string name="reports_total">Total</string>
+    <string name="reports_present">Hadir</string>
+    <string name="reports_late">Terlambat</string>
+    <string name="reports_sick">Sakit</string>
+    <string name="reports_authorized">Izin</string>
+    <string name="reports_absent">Alpa</string>
+    <string name="reports_percentage">Persentase</string>
+
+    <!-- Import/Export -->
+    <string name="import_export_title">Impor &amp; Ekspor</string>
+    <string name="ie_export_students">Ekspor Data Siswa</string>
+    <string name="ie_export_attendance">Ekspor Absensi</string>
+    <string name="ie_full_backup">Backup Lengkap</string>
+    <string name="ie_import_students">Impor Data Siswa</string>
+    <string name="ie_import_attendance">Impor Absensi</string>
+    <string name="ie_restore_backup">Restore Backup</string>
+    <string name="ie_exporting">MengEkspor&#8230;</string>
+    <string name="ie_importing">Mengimpor&#8230;</string>
+    <string name="ie_validating">Memvalidasi&#8230;</string>
+    <string name="ie_preview">Preview Data</string>
+    <string name="ie_confirm_import">Konfirmasi Impor</string>
+    <string name="ie_import_count">Jumlah data akan diimpor:</string>
+    <string name="ie_duplicate_detected">Ditemukan duplikat!</string>
+    <string name="ie_validate_error">Validasi gagal. Periksa format file.</string>
+    <string name="ie_select_file">Pilih File</string>
+    <string name="ie_json_file">File JSON</string>
+    <string name="ie_csv_file">File CSV</string>
+    <string name="ie_format_not_supported">Format tidak didukung. Gunakan JSON atau CSV.</string>
+    <string name="ie_file_empty">File kosong.</string>
+    <string name="ie_parse_error">Gagal memparse file.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_tts">Text-to-Speech</string>
+    <string name="settings_tts_enable">Aktifkan TTS</string>
+    <string name="settings_tts_volume">Volume</string>
+    <string name="settings_tts_speed">Kecepatan</string>
+    <string name="settings_tts_vibration">Getaran</string>
+    <string name="settings_templates">Template Pesan</string>
+    <string name="settings_template_success">Template Sukses</string>
+    <string name="settings_template_duplicate">Template Duplikat</string>
+    <string name="settings_template_error">Template Error</string>
+    <string name="settings_template_invalid">Template QR Invalid</string>
+    <string name="settings_session">Sesi Absensi</string>
+    <string name="settings_session_start">Mulai Sesi</string>
+    <string name="settings_session_end">Akhiri Sesi</string>
+    <string name="settings_session_active">Sesi Aktif</string>
+    <string name="settings_session_inactive">Sesi Dinonaktifkan</string>
+    <string name="settings_session_time">Waktu Masuk Sesi</string>
+    <string name="settings_late_threshold">Batas Keterlambatan (menit)</string>
+    <string name="settings_data_management">Manajemen Data</string>
+    <string name="settings_clear_attendance">Hapus Semua Data Absensi</string>
+    <string name="settings_clear_students">Hapus Semua Data Siswa</string>
+    <string name="settings_clear_all">Reset Semua Data</string>
+    <string name="settings_about">Tentang</string>
+    <string name="settings_version">Versi Aplikasi</string>
+
+    <!-- Common -->
+    <string name="btn_save">Simpan</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_delete">Hapus</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_add">Tambah</string>
+    <string name="btn_back">Kembali</string>
+    <string name="btn_search">Cari</string>
+    <string name="btn_filter">Filter</string>
+    <string name="btn_close">Tutup</string>
+    <string name="btn_print">Print</string>
+    <string name="btn_download">Download</string>
+    <string name="btn_confirm">Konfirmasi</string>
+    <string name="btn_import">Impor</string>
+    <string name="btn_export">Ekspor</string>
+
+    <!-- Messages -->
+    <string name="msg_success">Berhasil</string>
+    <string name="msg_error">Terjadi kesalahan</string>
+    <string name="msg_saved">Data berhasil disimpan</string>
+    <string name="msg_deleted">Data berhasil dihapus</string>
+    <string name="msg_already_absent">Sudah absen</string>
+    <string name="msg_export_success">Berhasil diekspor</string>
+    <string name="msg_import_success">Berhasil diimpor</string>
+    <string name="msg_session_started">Sesi absensi dimulai</string>
+    <string name="msg_session_ended">Sesi absensi diakhiri</string>
+
+    <!-- Placeholders -->
+    <string name="ph_name">%s sudah melakukan absensi.</string>
+    <string name="ph_qr_not_recognized">QR Code tidak dapat dikenali.</string>
+    <string name="ph_qr_invalid">QR Code tidak valid.</string>
+
+    <!-- TTS placeholders -->
+    <string name="tpl_success">%s, absensi berhasil.</string>
+    <string name="tpl_duplicate">%s sudah melakukan absensi.</string>
+    <string name="tpl_error">QR Code tidak dapat dikenali.</string>
+    <string name="tpl_invalid">QR Code tidak valid.</string>
+
+    <!-- Student detail -->
+    <string name="detail_nis">NIS</string>
+    <string name="detail_nama">Nama</string>
+    <string name="detail_kelas">Kelas</string>
+    <string name="detail_jurusan">Jurusan</string>
+    <string name="detail_status">Status</string>
+    <string name="detail_absensi">Absensi</string>
+    <string name="detail_waktu">Waktu</string>
+    <string name="detail_lahir">Tempat, Tgl Lahir</string>
+    <string name="detail_alamat">Alamat</string>
+    <string name="detail_kontak">Kontak</string>
+    <string name="detail_orangtua">Orang Tua</string>
+    <string name="detail_hadir">Hadir</string>
+    <string name="detail_terlambat">Terlambat</string>
+    <string name="detail_sakit">Sakit</string>
+    <string name="detail_izin">Izin</string>
+    <string name="detail_alpa">Alpa</string>
+</resources>
